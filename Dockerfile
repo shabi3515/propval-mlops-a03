@@ -1,1 +1,1 @@
-FROM astrocrpublic.azurecr.io/runtime:3.4-1
+FROM astrocrpublic.azurecr.io/runtime:3.3-9-python-3.12
